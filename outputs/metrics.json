@@ -1,0 +1,1823 @@
+{
+  "in_sample": {
+    "label": "in_sample",
+    "window": [
+      "2023-01-02",
+      "2025-12-31"
+    ],
+    "attention_gate": true,
+    "initial_equity": 1000000.0,
+    "final_equity": 1488262.54,
+    "total_return_pct": 48.83,
+    "cagr_pct": 14.2,
+    "max_drawdown_pct": -19.48,
+    "worst_day": {
+      "date": "2024-06-04",
+      "pct": -15.74,
+      "rupees": -281114.73
+    },
+    "sharpe": 0.99,
+    "win_rate_pct": 34.6,
+    "profit_factor": 1.84,
+    "avg_win_pct": 21.12,
+    "avg_loss_pct": -5.29,
+    "trades": 81,
+    "candidates": 1507,
+    "declined": 411,
+    "taken": 81,
+    "capacity_declines": 1015,
+    "decline_rate_pct": 27.3,
+    "veto_counts": {
+      "regime": 411
+    },
+    "exposure_avg_pct": 48.2,
+    "exposure_peak_pct": 95.9,
+    "max_concurrent": 5,
+    "worst_trade": {
+      "symbol": "ADANIPORTS",
+      "return_pct": -18.18,
+      "equity_pct": -3.14,
+      "date": "2024-06-04"
+    },
+    "best_trade": {
+      "symbol": "BSE",
+      "return_pct": 167.49
+    },
+    "gross_pnl": 560653.12,
+    "total_costs": 72390.59,
+    "cost_pct_of_gross": 12.9,
+    "halts": [
+      {
+        "date": "2023-05-30",
+        "type": "HALT",
+        "detail": "monthly profit target 6.21%: done for the month"
+      },
+      {
+        "date": "2023-09-12",
+        "type": "HALT",
+        "detail": "daily loss limit -2.50%"
+      },
+      {
+        "date": "2023-10-27",
+        "type": "HALT",
+        "detail": "monthly profit target 6.24%: done for the month"
+      },
+      {
+        "date": "2023-11-13",
+        "type": "HALT",
+        "detail": "monthly profit target 11.60%: done for the month"
+      },
+      {
+        "date": "2023-12-20",
+        "type": "HALT",
+        "detail": "daily loss limit -3.04%"
+      },
+      {
+        "date": "2024-01-23",
+        "type": "HALT",
+        "detail": "daily loss limit -2.05%"
+      },
+      {
+        "date": "2024-01-29",
+        "type": "HALT",
+        "detail": "monthly profit target 8.33%: done for the month"
+      },
+      {
+        "date": "2024-02-07",
+        "type": "HALT",
+        "detail": "monthly profit target 7.10%: done for the month"
+      },
+      {
+        "date": "2024-03-13",
+        "type": "HALT",
+        "detail": "daily loss limit -4.49%"
+      },
+      {
+        "date": "2024-06-04",
+        "type": "HALT",
+        "detail": "daily loss limit -15.74%"
+      },
+      {
+        "date": "2024-06-04",
+        "type": "HALT",
+        "detail": "drawdown guard -15.74%: no new entries"
+      },
+      {
+        "date": "2024-07-03",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2024-11-26",
+        "type": "HALT",
+        "detail": "drawdown guard -15.14%: no new entries"
+      },
+      {
+        "date": "2024-12-24",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2024-12-26",
+        "type": "HALT",
+        "detail": "drawdown guard -16.35%: no new entries"
+      },
+      {
+        "date": "2025-01-23",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-01-24",
+        "type": "HALT",
+        "detail": "drawdown guard -16.94%: no new entries"
+      },
+      {
+        "date": "2025-02-20",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-02-21",
+        "type": "HALT",
+        "detail": "drawdown guard -16.94%: no new entries"
+      },
+      {
+        "date": "2025-03-25",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-03-26",
+        "type": "HALT",
+        "detail": "drawdown guard -17.16%: no new entries"
+      },
+      {
+        "date": "2025-04-29",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-04-30",
+        "type": "HALT",
+        "detail": "drawdown guard -18.00%: no new entries"
+      },
+      {
+        "date": "2025-05-29",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-05-30",
+        "type": "HALT",
+        "detail": "drawdown guard -16.97%: no new entries"
+      },
+      {
+        "date": "2025-06-27",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-06-30",
+        "type": "HALT",
+        "detail": "drawdown guard -17.77%: no new entries"
+      },
+      {
+        "date": "2025-07-28",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-07-29",
+        "type": "HALT",
+        "detail": "drawdown guard -18.65%: no new entries"
+      },
+      {
+        "date": "2025-08-28",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-08-29",
+        "type": "HALT",
+        "detail": "drawdown guard -18.59%: no new entries"
+      },
+      {
+        "date": "2025-09-26",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-09-29",
+        "type": "HALT",
+        "detail": "drawdown guard -18.85%: no new entries"
+      },
+      {
+        "date": "2025-10-29",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-10-30",
+        "type": "HALT",
+        "detail": "drawdown guard -19.12%: no new entries"
+      },
+      {
+        "date": "2025-11-28",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-12-01",
+        "type": "HALT",
+        "detail": "drawdown guard -18.76%: no new entries"
+      },
+      {
+        "date": "2025-12-30",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-12-31",
+        "type": "HALT",
+        "detail": "drawdown guard -16.57%: no new entries"
+      }
+    ],
+    "best_month_pct": 16.81,
+    "worst_month_pct": -10.15,
+    "months_positive": 19,
+    "months_total": 36,
+    "benchmark_return_pct": 43.59
+  },
+  "out_of_sample": {
+    "label": "out_of_sample",
+    "window": [
+      "2026-01-01",
+      "2026-12-28"
+    ],
+    "attention_gate": true,
+    "initial_equity": 1000000.0,
+    "final_equity": 861895.17,
+    "total_return_pct": -13.81,
+    "cagr_pct": -13.96,
+    "max_drawdown_pct": -16.86,
+    "worst_day": {
+      "date": "2026-03-04",
+      "pct": -3.46,
+      "rupees": -33275.1
+    },
+    "sharpe": -1.45,
+    "win_rate_pct": 27.3,
+    "profit_factor": 0.22,
+    "avg_win_pct": 3.67,
+    "avg_loss_pct": -4.32,
+    "trades": 44,
+    "candidates": 446,
+    "declined": 211,
+    "taken": 44,
+    "capacity_declines": 191,
+    "decline_rate_pct": 47.3,
+    "veto_counts": {
+      "regime": 211
+    },
+    "exposure_avg_pct": 41.6,
+    "exposure_peak_pct": 96.9,
+    "max_concurrent": 5,
+    "worst_trade": {
+      "symbol": "BSE",
+      "return_pct": -10.06,
+      "equity_pct": -1.51,
+      "date": "2026-02-10"
+    },
+    "best_trade": {
+      "symbol": "BSE",
+      "return_pct": 21.95
+    },
+    "gross_pnl": -114831.57,
+    "total_costs": 23273.21,
+    "cost_pct_of_gross": null,
+    "halts": [
+      {
+        "date": "2026-01-30",
+        "type": "HALT",
+        "detail": "daily loss limit -3.16%"
+      },
+      {
+        "date": "2026-02-02",
+        "type": "HALT",
+        "detail": "daily loss limit -2.61%"
+      },
+      {
+        "date": "2026-03-04",
+        "type": "HALT",
+        "detail": "daily loss limit -3.46%"
+      },
+      {
+        "date": "2026-03-09",
+        "type": "HALT",
+        "detail": "daily loss limit -2.45%"
+      },
+      {
+        "date": "2026-09-01",
+        "type": "HALT",
+        "detail": "drawdown guard -15.08%: no new entries"
+      },
+      {
+        "date": "2026-09-30",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2026-10-01",
+        "type": "HALT",
+        "detail": "drawdown guard -16.58%: no new entries"
+      },
+      {
+        "date": "2026-11-02",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2026-11-03",
+        "type": "HALT",
+        "detail": "drawdown guard -16.40%: no new entries"
+      },
+      {
+        "date": "2026-12-03",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2026-12-04",
+        "type": "HALT",
+        "detail": "drawdown guard -16.77%: no new entries"
+      }
+    ],
+    "best_month_pct": 1.64,
+    "worst_month_pct": -8.79,
+    "months_positive": 5,
+    "months_total": 12,
+    "benchmark_return_pct": -3.16
+  },
+  "in_sample_all_gates_on": {
+    "label": "in_sample_all_gates_on",
+    "window": [
+      "2023-01-02",
+      "2025-12-31"
+    ],
+    "attention_gate": true,
+    "initial_equity": 1000000.0,
+    "final_equity": 1274003.33,
+    "total_return_pct": 27.4,
+    "cagr_pct": 8.42,
+    "max_drawdown_pct": -18.07,
+    "worst_day": {
+      "date": "2024-06-04",
+      "pct": -5.9,
+      "rupees": -82298.5
+    },
+    "sharpe": 0.85,
+    "win_rate_pct": 26.7,
+    "profit_factor": 1.54,
+    "avg_win_pct": 19.75,
+    "avg_loss_pct": -4.68,
+    "trades": 86,
+    "candidates": 1758,
+    "declined": 926,
+    "taken": 86,
+    "capacity_declines": 746,
+    "decline_rate_pct": 52.7,
+    "veto_counts": {
+      "regime": 490,
+      "attention": 31,
+      "volatility": 359,
+      "breadth": 46
+    },
+    "exposure_avg_pct": 45.8,
+    "exposure_peak_pct": 96.3,
+    "max_concurrent": 5,
+    "worst_trade": {
+      "symbol": "ETERNAL",
+      "return_pct": -8.14,
+      "equity_pct": -1.05,
+      "date": "2023-08-07"
+    },
+    "best_trade": {
+      "symbol": "BAJAJ-AUTO",
+      "return_pct": 78.88
+    },
+    "gross_pnl": 339632.54,
+    "total_costs": 65629.15,
+    "cost_pct_of_gross": 19.3,
+    "halts": [
+      {
+        "date": "2023-05-29",
+        "type": "HALT",
+        "detail": "monthly profit target 6.02%: done for the month"
+      },
+      {
+        "date": "2023-11-16",
+        "type": "HALT",
+        "detail": "monthly profit target 6.63%: done for the month"
+      },
+      {
+        "date": "2024-01-15",
+        "type": "HALT",
+        "detail": "monthly profit target 6.63%: done for the month"
+      },
+      {
+        "date": "2024-02-16",
+        "type": "HALT",
+        "detail": "monthly profit target 6.42%: done for the month"
+      },
+      {
+        "date": "2024-03-13",
+        "type": "HALT",
+        "detail": "daily loss limit -3.69%"
+      },
+      {
+        "date": "2024-05-07",
+        "type": "HALT",
+        "detail": "daily loss limit -2.03%"
+      },
+      {
+        "date": "2024-06-04",
+        "type": "HALT",
+        "detail": "daily loss limit -5.90%"
+      },
+      {
+        "date": "2024-08-05",
+        "type": "HALT",
+        "detail": "daily loss limit -2.66%"
+      },
+      {
+        "date": "2025-04-07",
+        "type": "HALT",
+        "detail": "daily loss limit -2.78%"
+      },
+      {
+        "date": "2025-04-07",
+        "type": "HALT",
+        "detail": "drawdown guard -15.37%: no new entries"
+      },
+      {
+        "date": "2025-05-09",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-05-12",
+        "type": "HALT",
+        "detail": "drawdown guard -15.34%: no new entries"
+      },
+      {
+        "date": "2025-06-09",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-06-10",
+        "type": "HALT",
+        "detail": "drawdown guard -16.00%: no new entries"
+      },
+      {
+        "date": "2025-07-08",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-07-09",
+        "type": "HALT",
+        "detail": "drawdown guard -17.98%: no new entries"
+      },
+      {
+        "date": "2025-08-06",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-08-07",
+        "type": "HALT",
+        "detail": "drawdown guard -17.98%: no new entries"
+      },
+      {
+        "date": "2025-09-08",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-09-09",
+        "type": "HALT",
+        "detail": "drawdown guard -17.84%: no new entries"
+      },
+      {
+        "date": "2025-10-08",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-10-09",
+        "type": "HALT",
+        "detail": "drawdown guard -17.10%: no new entries"
+      },
+      {
+        "date": "2025-11-10",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-11-11",
+        "type": "HALT",
+        "detail": "drawdown guard -16.99%: no new entries"
+      },
+      {
+        "date": "2025-12-09",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-12-10",
+        "type": "HALT",
+        "detail": "drawdown guard -17.46%: no new entries"
+      }
+    ],
+    "best_month_pct": 11.55,
+    "worst_month_pct": -6.66,
+    "months_positive": 18,
+    "months_total": 36,
+    "benchmark_return_pct": 43.59
+  },
+  "out_of_sample_all_gates_on": {
+    "label": "out_of_sample_all_gates_on",
+    "window": [
+      "2026-01-01",
+      "2026-12-28"
+    ],
+    "attention_gate": true,
+    "initial_equity": 1000000.0,
+    "final_equity": 888468.84,
+    "total_return_pct": -11.15,
+    "cagr_pct": -11.28,
+    "max_drawdown_pct": -13.94,
+    "worst_day": {
+      "date": "2026-01-30",
+      "pct": -2.87,
+      "rupees": -29020.57
+    },
+    "sharpe": -1.35,
+    "win_rate_pct": 22.2,
+    "profit_factor": 0.34,
+    "avg_win_pct": 7.78,
+    "avg_loss_pct": -3.93,
+    "trades": 45,
+    "candidates": 693,
+    "declined": 510,
+    "taken": 45,
+    "capacity_declines": 138,
+    "decline_rate_pct": 73.6,
+    "veto_counts": {
+      "volatility": 108,
+      "regime": 375,
+      "attention": 7,
+      "breadth": 20
+    },
+    "exposure_avg_pct": 35.9,
+    "exposure_peak_pct": 95.6,
+    "max_concurrent": 5,
+    "worst_trade": {
+      "symbol": "BSE",
+      "return_pct": -10.06,
+      "equity_pct": -1.51,
+      "date": "2026-02-10"
+    },
+    "best_trade": {
+      "symbol": "ETERNAL",
+      "return_pct": 17.21
+    },
+    "gross_pnl": -89208.11,
+    "total_costs": 22323.05,
+    "cost_pct_of_gross": null,
+    "halts": [
+      {
+        "date": "2026-01-30",
+        "type": "HALT",
+        "detail": "daily loss limit -2.87%"
+      },
+      {
+        "date": "2026-02-02",
+        "type": "HALT",
+        "detail": "daily loss limit -2.68%"
+      },
+      {
+        "date": "2026-03-04",
+        "type": "HALT",
+        "detail": "daily loss limit -2.63%"
+      }
+    ],
+    "best_month_pct": 2.24,
+    "worst_month_pct": -4.23,
+    "months_positive": 3,
+    "months_total": 12,
+    "benchmark_return_pct": -3.16
+  },
+  "in_sample_no_gates": {
+    "label": "in_sample_no_gates",
+    "window": [
+      "2023-01-02",
+      "2025-12-31"
+    ],
+    "attention_gate": true,
+    "initial_equity": 1000000.0,
+    "final_equity": 1793250.49,
+    "total_return_pct": 79.33,
+    "cagr_pct": 21.53,
+    "max_drawdown_pct": -21.69,
+    "worst_day": {
+      "date": "2024-06-04",
+      "pct": -15.7,
+      "rupees": -348131.47
+    },
+    "sharpe": 1.26,
+    "win_rate_pct": 30.5,
+    "profit_factor": 1.87,
+    "avg_win_pct": 25.65,
+    "avg_loss_pct": -5.22,
+    "trades": 105,
+    "candidates": 1372,
+    "declined": 0,
+    "taken": 105,
+    "capacity_declines": 1267,
+    "decline_rate_pct": 0.0,
+    "veto_counts": {},
+    "exposure_avg_pct": 60.3,
+    "exposure_peak_pct": 96.9,
+    "max_concurrent": 5,
+    "worst_trade": {
+      "symbol": "ADANIPORTS",
+      "return_pct": -18.18,
+      "equity_pct": -3.14,
+      "date": "2024-06-04"
+    },
+    "best_trade": {
+      "symbol": "BSE",
+      "return_pct": 294.35
+    },
+    "gross_pnl": 898308.55,
+    "total_costs": 105058.11,
+    "cost_pct_of_gross": 11.7,
+    "halts": [
+      {
+        "date": "2023-05-30",
+        "type": "HALT",
+        "detail": "monthly profit target 6.54%: done for the month"
+      },
+      {
+        "date": "2023-07-20",
+        "type": "HALT",
+        "detail": "monthly profit target 6.62%: done for the month"
+      },
+      {
+        "date": "2023-08-31",
+        "type": "HALT",
+        "detail": "monthly profit target 7.75%: done for the month"
+      },
+      {
+        "date": "2023-09-08",
+        "type": "HALT",
+        "detail": "monthly profit target 6.95%: done for the month"
+      },
+      {
+        "date": "2023-09-12",
+        "type": "HALT",
+        "detail": "daily loss limit -2.71%"
+      },
+      {
+        "date": "2023-10-19",
+        "type": "HALT",
+        "detail": "monthly profit target 6.10%: done for the month"
+      },
+      {
+        "date": "2023-11-07",
+        "type": "HALT",
+        "detail": "monthly profit target 7.36%: done for the month"
+      },
+      {
+        "date": "2023-11-20",
+        "type": "HALT",
+        "detail": "daily loss limit -2.82%"
+      },
+      {
+        "date": "2023-11-21",
+        "type": "HALT",
+        "detail": "daily loss limit -2.40%"
+      },
+      {
+        "date": "2023-12-20",
+        "type": "HALT",
+        "detail": "daily loss limit -3.00%"
+      },
+      {
+        "date": "2024-01-29",
+        "type": "HALT",
+        "detail": "monthly profit target 7.05%: done for the month"
+      },
+      {
+        "date": "2024-02-08",
+        "type": "HALT",
+        "detail": "monthly profit target 7.33%: done for the month"
+      },
+      {
+        "date": "2024-03-13",
+        "type": "HALT",
+        "detail": "daily loss limit -4.57%"
+      },
+      {
+        "date": "2024-04-30",
+        "type": "HALT",
+        "detail": "monthly profit target 6.16%: done for the month"
+      },
+      {
+        "date": "2024-06-04",
+        "type": "HALT",
+        "detail": "daily loss limit -15.70%"
+      },
+      {
+        "date": "2024-06-04",
+        "type": "HALT",
+        "detail": "drawdown guard -15.70%: no new entries"
+      },
+      {
+        "date": "2024-07-03",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2024-11-13",
+        "type": "HALT",
+        "detail": "daily loss limit -2.19%"
+      },
+      {
+        "date": "2025-01-06",
+        "type": "HALT",
+        "detail": "daily loss limit -2.20%"
+      },
+      {
+        "date": "2025-01-06",
+        "type": "HALT",
+        "detail": "drawdown guard -15.64%: no new entries"
+      },
+      {
+        "date": "2025-02-01",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-02-03",
+        "type": "HALT",
+        "detail": "drawdown guard -18.47%: no new entries"
+      },
+      {
+        "date": "2025-03-04",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-03-05",
+        "type": "HALT",
+        "detail": "drawdown guard -19.33%: no new entries"
+      },
+      {
+        "date": "2025-04-04",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-04-07",
+        "type": "HALT",
+        "detail": "drawdown guard -19.55%: no new entries"
+      },
+      {
+        "date": "2025-05-09",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-05-12",
+        "type": "HALT",
+        "detail": "drawdown guard -18.60%: no new entries"
+      },
+      {
+        "date": "2025-06-09",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-06-10",
+        "type": "HALT",
+        "detail": "drawdown guard -18.41%: no new entries"
+      },
+      {
+        "date": "2025-07-08",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-07-09",
+        "type": "HALT",
+        "detail": "drawdown guard -20.12%: no new entries"
+      },
+      {
+        "date": "2025-08-06",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-08-07",
+        "type": "HALT",
+        "detail": "drawdown guard -20.98%: no new entries"
+      },
+      {
+        "date": "2025-09-08",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-09-09",
+        "type": "HALT",
+        "detail": "drawdown guard -20.91%: no new entries"
+      },
+      {
+        "date": "2025-10-08",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-10-09",
+        "type": "HALT",
+        "detail": "drawdown guard -20.55%: no new entries"
+      },
+      {
+        "date": "2025-11-10",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-11-11",
+        "type": "HALT",
+        "detail": "drawdown guard -20.70%: no new entries"
+      },
+      {
+        "date": "2025-12-09",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-12-10",
+        "type": "HALT",
+        "detail": "drawdown guard -20.53%: no new entries"
+      }
+    ],
+    "best_month_pct": 21.43,
+    "worst_month_pct": -10.84,
+    "months_positive": 20,
+    "months_total": 36,
+    "benchmark_return_pct": 43.59
+  },
+  "out_of_sample_no_gates": {
+    "label": "out_of_sample_no_gates",
+    "window": [
+      "2026-01-01",
+      "2026-12-28"
+    ],
+    "attention_gate": true,
+    "initial_equity": 1000000.0,
+    "final_equity": 895078.66,
+    "total_return_pct": -10.49,
+    "cagr_pct": -10.61,
+    "max_drawdown_pct": -14.73,
+    "worst_day": {
+      "date": "2026-03-04",
+      "pct": -3.25,
+      "rupees": -32462.41
+    },
+    "sharpe": -0.79,
+    "win_rate_pct": 32.8,
+    "profit_factor": 0.53,
+    "avg_win_pct": 5.71,
+    "avg_loss_pct": -3.98,
+    "trades": 58,
+    "candidates": 654,
+    "declined": 0,
+    "taken": 58,
+    "capacity_declines": 596,
+    "decline_rate_pct": 0.0,
+    "veto_counts": {},
+    "exposure_avg_pct": 70.1,
+    "exposure_peak_pct": 96.9,
+    "max_concurrent": 5,
+    "worst_trade": {
+      "symbol": "BSE",
+      "return_pct": -6.8,
+      "equity_pct": -1.07,
+      "date": "2026-03-18"
+    },
+    "best_trade": {
+      "symbol": "ADANIENT",
+      "return_pct": 23.88
+    },
+    "gross_pnl": -69558.77,
+    "total_costs": 35362.55,
+    "cost_pct_of_gross": null,
+    "halts": [
+      {
+        "date": "2026-01-30",
+        "type": "HALT",
+        "detail": "daily loss limit -3.16%"
+      },
+      {
+        "date": "2026-02-02",
+        "type": "HALT",
+        "detail": "daily loss limit -2.61%"
+      },
+      {
+        "date": "2026-03-04",
+        "type": "HALT",
+        "detail": "daily loss limit -3.25%"
+      },
+      {
+        "date": "2026-03-09",
+        "type": "HALT",
+        "detail": "daily loss limit -2.70%"
+      },
+      {
+        "date": "2026-07-08",
+        "type": "HALT",
+        "detail": "daily loss limit -2.39%"
+      }
+    ],
+    "best_month_pct": 3.65,
+    "worst_month_pct": -7.64,
+    "months_positive": 6,
+    "months_total": 12,
+    "benchmark_return_pct": -3.16
+  },
+  "in_sample_no_attention": {
+    "label": "in_sample_no_attention",
+    "window": [
+      "2023-01-02",
+      "2025-12-31"
+    ],
+    "attention_gate": false,
+    "initial_equity": 1000000.0,
+    "final_equity": 1488262.54,
+    "total_return_pct": 48.83,
+    "cagr_pct": 14.2,
+    "max_drawdown_pct": -19.48,
+    "worst_day": {
+      "date": "2024-06-04",
+      "pct": -15.74,
+      "rupees": -281114.73
+    },
+    "sharpe": 0.99,
+    "win_rate_pct": 34.6,
+    "profit_factor": 1.84,
+    "avg_win_pct": 21.12,
+    "avg_loss_pct": -5.29,
+    "trades": 81,
+    "candidates": 1507,
+    "declined": 411,
+    "taken": 81,
+    "capacity_declines": 1015,
+    "decline_rate_pct": 27.3,
+    "veto_counts": {
+      "regime": 411
+    },
+    "exposure_avg_pct": 48.2,
+    "exposure_peak_pct": 95.9,
+    "max_concurrent": 5,
+    "worst_trade": {
+      "symbol": "ADANIPORTS",
+      "return_pct": -18.18,
+      "equity_pct": -3.14,
+      "date": "2024-06-04"
+    },
+    "best_trade": {
+      "symbol": "BSE",
+      "return_pct": 167.49
+    },
+    "gross_pnl": 560653.12,
+    "total_costs": 72390.59,
+    "cost_pct_of_gross": 12.9,
+    "halts": [
+      {
+        "date": "2023-05-30",
+        "type": "HALT",
+        "detail": "monthly profit target 6.21%: done for the month"
+      },
+      {
+        "date": "2023-09-12",
+        "type": "HALT",
+        "detail": "daily loss limit -2.50%"
+      },
+      {
+        "date": "2023-10-27",
+        "type": "HALT",
+        "detail": "monthly profit target 6.24%: done for the month"
+      },
+      {
+        "date": "2023-11-13",
+        "type": "HALT",
+        "detail": "monthly profit target 11.60%: done for the month"
+      },
+      {
+        "date": "2023-12-20",
+        "type": "HALT",
+        "detail": "daily loss limit -3.04%"
+      },
+      {
+        "date": "2024-01-23",
+        "type": "HALT",
+        "detail": "daily loss limit -2.05%"
+      },
+      {
+        "date": "2024-01-29",
+        "type": "HALT",
+        "detail": "monthly profit target 8.33%: done for the month"
+      },
+      {
+        "date": "2024-02-07",
+        "type": "HALT",
+        "detail": "monthly profit target 7.10%: done for the month"
+      },
+      {
+        "date": "2024-03-13",
+        "type": "HALT",
+        "detail": "daily loss limit -4.49%"
+      },
+      {
+        "date": "2024-06-04",
+        "type": "HALT",
+        "detail": "daily loss limit -15.74%"
+      },
+      {
+        "date": "2024-06-04",
+        "type": "HALT",
+        "detail": "drawdown guard -15.74%: no new entries"
+      },
+      {
+        "date": "2024-07-03",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2024-11-26",
+        "type": "HALT",
+        "detail": "drawdown guard -15.14%: no new entries"
+      },
+      {
+        "date": "2024-12-24",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2024-12-26",
+        "type": "HALT",
+        "detail": "drawdown guard -16.35%: no new entries"
+      },
+      {
+        "date": "2025-01-23",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-01-24",
+        "type": "HALT",
+        "detail": "drawdown guard -16.94%: no new entries"
+      },
+      {
+        "date": "2025-02-20",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-02-21",
+        "type": "HALT",
+        "detail": "drawdown guard -16.94%: no new entries"
+      },
+      {
+        "date": "2025-03-25",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-03-26",
+        "type": "HALT",
+        "detail": "drawdown guard -17.16%: no new entries"
+      },
+      {
+        "date": "2025-04-29",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-04-30",
+        "type": "HALT",
+        "detail": "drawdown guard -18.00%: no new entries"
+      },
+      {
+        "date": "2025-05-29",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-05-30",
+        "type": "HALT",
+        "detail": "drawdown guard -16.97%: no new entries"
+      },
+      {
+        "date": "2025-06-27",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-06-30",
+        "type": "HALT",
+        "detail": "drawdown guard -17.77%: no new entries"
+      },
+      {
+        "date": "2025-07-28",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-07-29",
+        "type": "HALT",
+        "detail": "drawdown guard -18.65%: no new entries"
+      },
+      {
+        "date": "2025-08-28",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-08-29",
+        "type": "HALT",
+        "detail": "drawdown guard -18.59%: no new entries"
+      },
+      {
+        "date": "2025-09-26",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-09-29",
+        "type": "HALT",
+        "detail": "drawdown guard -18.85%: no new entries"
+      },
+      {
+        "date": "2025-10-29",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-10-30",
+        "type": "HALT",
+        "detail": "drawdown guard -19.12%: no new entries"
+      },
+      {
+        "date": "2025-11-28",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-12-01",
+        "type": "HALT",
+        "detail": "drawdown guard -18.76%: no new entries"
+      },
+      {
+        "date": "2025-12-30",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2025-12-31",
+        "type": "HALT",
+        "detail": "drawdown guard -16.57%: no new entries"
+      }
+    ],
+    "best_month_pct": 16.81,
+    "worst_month_pct": -10.15,
+    "months_positive": 19,
+    "months_total": 36,
+    "benchmark_return_pct": 43.59
+  },
+  "out_of_sample_no_attention": {
+    "label": "out_of_sample_no_attention",
+    "window": [
+      "2026-01-01",
+      "2026-12-28"
+    ],
+    "attention_gate": false,
+    "initial_equity": 1000000.0,
+    "final_equity": 861895.17,
+    "total_return_pct": -13.81,
+    "cagr_pct": -13.96,
+    "max_drawdown_pct": -16.86,
+    "worst_day": {
+      "date": "2026-03-04",
+      "pct": -3.46,
+      "rupees": -33275.1
+    },
+    "sharpe": -1.45,
+    "win_rate_pct": 27.3,
+    "profit_factor": 0.22,
+    "avg_win_pct": 3.67,
+    "avg_loss_pct": -4.32,
+    "trades": 44,
+    "candidates": 446,
+    "declined": 211,
+    "taken": 44,
+    "capacity_declines": 191,
+    "decline_rate_pct": 47.3,
+    "veto_counts": {
+      "regime": 211
+    },
+    "exposure_avg_pct": 41.6,
+    "exposure_peak_pct": 96.9,
+    "max_concurrent": 5,
+    "worst_trade": {
+      "symbol": "BSE",
+      "return_pct": -10.06,
+      "equity_pct": -1.51,
+      "date": "2026-02-10"
+    },
+    "best_trade": {
+      "symbol": "BSE",
+      "return_pct": 21.95
+    },
+    "gross_pnl": -114831.57,
+    "total_costs": 23273.21,
+    "cost_pct_of_gross": null,
+    "halts": [
+      {
+        "date": "2026-01-30",
+        "type": "HALT",
+        "detail": "daily loss limit -3.16%"
+      },
+      {
+        "date": "2026-02-02",
+        "type": "HALT",
+        "detail": "daily loss limit -2.61%"
+      },
+      {
+        "date": "2026-03-04",
+        "type": "HALT",
+        "detail": "daily loss limit -3.46%"
+      },
+      {
+        "date": "2026-03-09",
+        "type": "HALT",
+        "detail": "daily loss limit -2.45%"
+      },
+      {
+        "date": "2026-09-01",
+        "type": "HALT",
+        "detail": "drawdown guard -15.08%: no new entries"
+      },
+      {
+        "date": "2026-09-30",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2026-10-01",
+        "type": "HALT",
+        "detail": "drawdown guard -16.58%: no new entries"
+      },
+      {
+        "date": "2026-11-02",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2026-11-03",
+        "type": "HALT",
+        "detail": "drawdown guard -16.40%: no new entries"
+      },
+      {
+        "date": "2026-12-03",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2026-12-04",
+        "type": "HALT",
+        "detail": "drawdown guard -16.77%: no new entries"
+      }
+    ],
+    "best_month_pct": 1.64,
+    "worst_month_pct": -8.79,
+    "months_positive": 5,
+    "months_total": 12,
+    "benchmark_return_pct": -3.16
+  },
+  "out_of_sample_old_guard": {
+    "label": "out_of_sample_old_guard",
+    "window": [
+      "2026-01-01",
+      "2026-12-28"
+    ],
+    "attention_gate": true,
+    "initial_equity": 1000000.0,
+    "final_equity": 862459.72,
+    "total_return_pct": -13.75,
+    "cagr_pct": -13.9,
+    "max_drawdown_pct": -16.58,
+    "worst_day": {
+      "date": "2026-03-04",
+      "pct": -3.46,
+      "rupees": -33275.1
+    },
+    "sharpe": -1.45,
+    "win_rate_pct": 25.0,
+    "profit_factor": 0.22,
+    "avg_win_pct": 4.3,
+    "avg_loss_pct": -4.54,
+    "trades": 40,
+    "candidates": 433,
+    "declined": 202,
+    "taken": 40,
+    "capacity_declines": 191,
+    "decline_rate_pct": 46.7,
+    "veto_counts": {
+      "regime": 202
+    },
+    "exposure_avg_pct": 39.5,
+    "exposure_peak_pct": 96.9,
+    "max_concurrent": 5,
+    "worst_trade": {
+      "symbol": "BSE",
+      "return_pct": -10.06,
+      "equity_pct": -1.51,
+      "date": "2026-02-10"
+    },
+    "best_trade": {
+      "symbol": "BSE",
+      "return_pct": 21.95
+    },
+    "gross_pnl": -115736.3,
+    "total_costs": 21803.94,
+    "cost_pct_of_gross": null,
+    "halts": [
+      {
+        "date": "2026-01-30",
+        "type": "HALT",
+        "detail": "daily loss limit -3.16%"
+      },
+      {
+        "date": "2026-02-02",
+        "type": "HALT",
+        "detail": "daily loss limit -2.61%"
+      },
+      {
+        "date": "2026-03-04",
+        "type": "HALT",
+        "detail": "daily loss limit -3.46%"
+      },
+      {
+        "date": "2026-03-09",
+        "type": "HALT",
+        "detail": "daily loss limit -2.45%"
+      },
+      {
+        "date": "2026-09-01",
+        "type": "HALT",
+        "detail": "drawdown guard -15.08%: no new entries"
+      }
+    ],
+    "best_month_pct": 1.64,
+    "worst_month_pct": -8.79,
+    "months_positive": 4,
+    "months_total": 12,
+    "benchmark_return_pct": -3.16
+  },
+  "out_of_sample_previous_config": {
+    "label": "out_of_sample_config_regime_vol_attention",
+    "window": [
+      "2026-01-01",
+      "2026-12-28"
+    ],
+    "attention_gate": true,
+    "initial_equity": 1000000.0,
+    "final_equity": 848909.93,
+    "total_return_pct": -15.11,
+    "cagr_pct": -15.27,
+    "max_drawdown_pct": -16.13,
+    "worst_day": {
+      "date": "2026-01-30",
+      "pct": -2.87,
+      "rupees": -29020.57
+    },
+    "sharpe": -2.0,
+    "win_rate_pct": 14.0,
+    "profit_factor": 0.13,
+    "avg_win_pct": 5.31,
+    "avg_loss_pct": -3.93,
+    "trades": 43,
+    "candidates": 448,
+    "declined": 297,
+    "taken": 43,
+    "capacity_declines": 108,
+    "decline_rate_pct": 66.3,
+    "veto_counts": {
+      "volatility": 81,
+      "regime": 209,
+      "attention": 7
+    },
+    "exposure_avg_pct": 29.8,
+    "exposure_peak_pct": 95.6,
+    "max_concurrent": 5,
+    "worst_trade": {
+      "symbol": "BSE",
+      "return_pct": -10.06,
+      "equity_pct": -1.51,
+      "date": "2026-02-10"
+    },
+    "best_trade": {
+      "symbol": "NESTLEIND",
+      "return_pct": 8.77
+    },
+    "gross_pnl": -129984.58,
+    "total_costs": 21105.47,
+    "cost_pct_of_gross": null,
+    "halts": [
+      {
+        "date": "2026-01-30",
+        "type": "HALT",
+        "detail": "daily loss limit -2.87%"
+      },
+      {
+        "date": "2026-02-02",
+        "type": "HALT",
+        "detail": "daily loss limit -2.68%"
+      },
+      {
+        "date": "2026-03-04",
+        "type": "HALT",
+        "detail": "daily loss limit -2.63%"
+      },
+      {
+        "date": "2026-09-10",
+        "type": "HALT",
+        "detail": "drawdown guard -15.00%: no new entries"
+      },
+      {
+        "date": "2026-10-12",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2026-10-13",
+        "type": "HALT",
+        "detail": "drawdown guard -16.08%: no new entries"
+      },
+      {
+        "date": "2026-11-12",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2026-11-13",
+        "type": "HALT",
+        "detail": "drawdown guard -16.13%: no new entries"
+      },
+      {
+        "date": "2026-12-14",
+        "type": "REARM",
+        "detail": "entries re-enabled: 20 sessions elapsed"
+      },
+      {
+        "date": "2026-12-15",
+        "type": "HALT",
+        "detail": "drawdown guard -15.92%: no new entries"
+      }
+    ],
+    "best_month_pct": 0.92,
+    "worst_month_pct": -6.31,
+    "months_positive": 3,
+    "months_total": 12,
+    "benchmark_return_pct": -3.16
+  },
+  "gate_value_is": [
+    {
+      "variant": "all five gates live",
+      "gate": "",
+      "return_pct": 27.4,
+      "max_dd_pct": -18.07,
+      "profit_factor": 1.54,
+      "trades": 86,
+      "delta_vs_full_stack": 0.0,
+      "delta_vs_shipped": -21.43
+    },
+    {
+      "variant": "all five, without regime",
+      "gate": "regime",
+      "return_pct": 25.66,
+      "max_dd_pct": -19.04,
+      "profit_factor": 1.5,
+      "trades": 100,
+      "delta_vs_full_stack": -1.74,
+      "delta_vs_shipped": null
+    },
+    {
+      "variant": "all five, without volatility",
+      "gate": "volatility",
+      "return_pct": 47.46,
+      "max_dd_pct": -19.61,
+      "profit_factor": 1.6,
+      "trades": 91,
+      "delta_vs_full_stack": 20.06,
+      "delta_vs_shipped": null
+    },
+    {
+      "variant": "all five, without cost-to-edge",
+      "gate": "cost-to-edge",
+      "return_pct": 27.4,
+      "max_dd_pct": -18.07,
+      "profit_factor": 1.54,
+      "trades": 86,
+      "delta_vs_full_stack": 0.0,
+      "delta_vs_shipped": null
+    },
+    {
+      "variant": "all five, without breadth",
+      "gate": "breadth",
+      "return_pct": 35.15,
+      "max_dd_pct": -18.71,
+      "profit_factor": 1.68,
+      "trades": 92,
+      "delta_vs_full_stack": 7.75,
+      "delta_vs_shipped": null
+    },
+    {
+      "variant": "all five, without attention",
+      "gate": "attention",
+      "return_pct": 30.52,
+      "max_dd_pct": -18.67,
+      "profit_factor": 1.61,
+      "trades": 86,
+      "delta_vs_full_stack": 3.12,
+      "delta_vs_shipped": null
+    },
+    {
+      "variant": "shipped config: regime",
+      "gate": "",
+      "return_pct": 48.83,
+      "max_dd_pct": -19.48,
+      "profit_factor": 1.84,
+      "trades": 81,
+      "delta_vs_full_stack": 21.43,
+      "delta_vs_shipped": 0.0
+    },
+    {
+      "variant": "shipped, attention added back",
+      "gate": "attention",
+      "return_pct": 51.69,
+      "max_dd_pct": -19.4,
+      "profit_factor": 1.93,
+      "trades": 78,
+      "delta_vs_full_stack": null,
+      "delta_vs_shipped": 2.86
+    },
+    {
+      "variant": "shipped, breadth added back",
+      "gate": "breadth",
+      "return_pct": 38.83,
+      "max_dd_pct": -19.27,
+      "profit_factor": 1.5,
+      "trades": 96,
+      "delta_vs_full_stack": null,
+      "delta_vs_shipped": -10.0
+    },
+    {
+      "variant": "shipped, cost-to-edge added back",
+      "gate": "cost-to-edge",
+      "return_pct": 48.83,
+      "max_dd_pct": -19.48,
+      "profit_factor": 1.84,
+      "trades": 81,
+      "delta_vs_full_stack": null,
+      "delta_vs_shipped": 0.0
+    },
+    {
+      "variant": "shipped, volatility added back",
+      "gate": "volatility",
+      "return_pct": 37.94,
+      "max_dd_pct": -18.83,
+      "profit_factor": 1.75,
+      "trades": 84,
+      "delta_vs_full_stack": null,
+      "delta_vs_shipped": -10.89
+    },
+    {
+      "variant": "no gates at all",
+      "gate": "all",
+      "return_pct": 79.33,
+      "max_dd_pct": -21.69,
+      "profit_factor": 1.87,
+      "trades": 105,
+      "delta_vs_full_stack": 51.93,
+      "delta_vs_shipped": 30.5
+    }
+  ],
+  "sensitivity_is": [
+    {
+      "variant": "shipped: regime only, 4xATR trail, guard re-arms",
+      "return_pct": 48.83,
+      "max_dd_pct": -19.48,
+      "profit_factor": 1.84,
+      "trades": 81,
+      "guard_fires": 15,
+      "guard_rearms": 14
+    },
+    {
+      "variant": "guard off entirely",
+      "return_pct": 50.14,
+      "max_dd_pct": -27.91,
+      "profit_factor": 1.46,
+      "trades": 120,
+      "guard_fires": 0,
+      "guard_rearms": 0
+    },
+    {
+      "variant": "guard locks until a new high (old behaviour)",
+      "return_pct": 53.33,
+      "max_dd_pct": -15.74,
+      "profit_factor": 2.55,
+      "trades": 40,
+      "guard_fires": 1,
+      "guard_rearms": 0
+    },
+    {
+      "variant": "trail 3xATR instead of 4x",
+      "return_pct": 30.37,
+      "max_dd_pct": -21.68,
+      "profit_factor": 1.41,
+      "trades": 99,
+      "guard_fires": 14,
+      "guard_rearms": 13
+    },
+    {
+      "variant": "old exit: 40-day cap, no trail",
+      "return_pct": 40.88,
+      "max_dd_pct": -20.95,
+      "profit_factor": 1.43,
+      "trades": 113,
+      "guard_fires": 13,
+      "guard_rearms": 12
+    },
+    {
+      "variant": "volatility gate added back",
+      "return_pct": 37.94,
+      "max_dd_pct": -18.83,
+      "profit_factor": 1.75,
+      "trades": 84,
+      "guard_fires": 12,
+      "guard_rearms": 11
+    },
+    {
+      "variant": "breadth gate added back",
+      "return_pct": 38.83,
+      "max_dd_pct": -19.27,
+      "profit_factor": 1.5,
+      "trades": 96,
+      "guard_fires": 8,
+      "guard_rearms": 7
+    },
+    {
+      "variant": "attention gate added back",
+      "return_pct": 51.69,
+      "max_dd_pct": -19.4,
+      "profit_factor": 1.93,
+      "trades": 78,
+      "guard_fires": 15,
+      "guard_rearms": 14
+    },
+    {
+      "variant": "all five gates live",
+      "return_pct": 27.4,
+      "max_dd_pct": -18.07,
+      "profit_factor": 1.54,
+      "trades": 86,
+      "guard_fires": 9,
+      "guard_rearms": 8
+    }
+  ],
+  "frozen": {
+    "disabled_gates": [
+      "attention",
+      "breadth",
+      "cost-to-edge",
+      "volatility"
+    ],
+    "config": {
+      "regime_sma": 200,
+      "regime_slope": 20,
+      "vol_window": 20,
+      "vol_pct_window": 252,
+      "vol_half_pct": 60.0,
+      "vol_veto_pct": 80.0,
+      "edge_atr_mult": 1.5,
+      "edge_min_ratio": 3.0,
+      "breadth_sma": 50,
+      "breadth_min_pct": 40.0,
+      "attention_window": 90,
+      "attention_min_days": 45,
+      "attention_z": 3.0,
+      "attention_lag": 1,
+      "breakout_days": 20,
+      "atr_window": 20,
+      "stop_atr_mult": 2.0,
+      "max_stop_pct": 8.0,
+      "trailing_atr_mult": 4.0,
+      "hold_days": 0,
+      "risk_pct": 1.0,
+      "max_positions": 5,
+      "max_position_pct": 20.0,
+      "max_deployed_pct": 95.0,
+      "daily_loss_pct": 2.0,
+      "monthly_target_pct": 6.0,
+      "dd_half_pct": 10.0,
+      "dd_stop_pct": 15.0,
+      "dd_rearm_recovery_pct": 5.0,
+      "dd_rearm_sessions": 20,
+      "attention_enabled": true
+    },
+    "costs": {
+      "brokerage": 0.0003,
+      "stt": 0.001,
+      "exchange": 2.97e-05,
+      "sebi": 1e-06,
+      "gst": 0.18,
+      "stamp": 0.00015,
+      "spread": 0.0002,
+      "slippage": 0.0005,
+      "round_trip_pct": 0.433
+    },
+    "windows": {
+      "in_sample": [
+        "2023-01-01",
+        "2025-12-31"
+      ],
+      "out_of_sample": [
+        "2026-01-01",
+        "2026-12-31"
+      ]
+    }
+  },
+  "oos_attribution": {
+    "total_return_pct": -13.81,
+    "benchmark_return_pct": -3.16,
+    "trades": 44,
+    "winners": 12,
+    "losers": 32,
+    "win_rate_pct": 27.3,
+    "avg_winner_pct": 3.67,
+    "avg_loser_pct": -4.32,
+    "gross_profit": -114831.57,
+    "costs_paid": 23273.21,
+    "costs_pct_of_start_equity": 2.33,
+    "trades_closed_within_5_sessions": 16,
+    "avg_days_held": 17.7,
+    "exits_by_reason": {
+      "close below 50d": {
+        "count": 14,
+        "mean": -0.58
+      },
+      "end of test": {
+        "count": 2,
+        "mean": -0.29
+      },
+      "stop": {
+        "count": 18,
+        "mean": -5.06
+      },
+      "stop (gap)": {
+        "count": 5,
+        "mean": -3.99
+      },
+      "trail stop": {
+        "count": 5,
+        "mean": 5.08
+      }
+    },
+    "exposure_avg_pct": 41.6,
+    "guard_first_fire": "2026-09-01",
+    "guard_fires": 4,
+    "guard_rearms": 3,
+    "old_guard_fire": "2026-09-01",
+    "old_guard_loss_after_fire_pct": -1.77,
+    "old_guard_share_of_total_loss_pct": 11.3,
+    "old_guard_total_return_pct": -13.75
+  }
+}

@@ -1,0 +1,5 @@
+[flake8]
+max-line-length = 110
+exclude = .git,__pycache__,data,outputs,build
+per-file-ignores =
+    veto/dashboard.py:E501

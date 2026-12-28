@@ -1,0 +1,45 @@
+{
+  "total_return_pct": -13.81,
+  "benchmark_return_pct": -3.16,
+  "trades": 44,
+  "winners": 12,
+  "losers": 32,
+  "win_rate_pct": 27.3,
+  "avg_winner_pct": 3.67,
+  "avg_loser_pct": -4.32,
+  "gross_profit": -114831.57,
+  "costs_paid": 23273.21,
+  "costs_pct_of_start_equity": 2.33,
+  "trades_closed_within_5_sessions": 16,
+  "avg_days_held": 17.7,
+  "exits_by_reason": {
+    "close below 50d": {
+      "count": 14,
+      "mean": -0.58
+    },
+    "end of test": {
+      "count": 2,
+      "mean": -0.29
+    },
+    "stop": {
+      "count": 18,
+      "mean": -5.06
+    },
+    "stop (gap)": {
+      "count": 5,
+      "mean": -3.99
+    },
+    "trail stop": {
+      "count": 5,
+      "mean": 5.08
+    }
+  },
+  "exposure_avg_pct": 41.6,
+  "guard_first_fire": "2026-09-01",
+  "guard_fires": 4,
+  "guard_rearms": 3,
+  "old_guard_fire": "2026-09-01",
+  "old_guard_loss_after_fire_pct": -1.77,
+  "old_guard_share_of_total_loss_pct": 11.3,
+  "old_guard_total_return_pct": -13.75
+}

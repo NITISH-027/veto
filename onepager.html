@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>VETO &middot; one-pager</title>
+<style>
+@page { size: A4; margin: 6.5mm 9mm; }
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;color:#14140f;font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+  font-size:8.0px;line-height:1.33;-webkit-font-smoothing:antialiased}
+.mono{font-family:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace}
+.head{display:flex;align-items:baseline;gap:9px;border-bottom:1.5px solid #14140f;padding-bottom:3px}
+.brand{font-size:15px;font-weight:800;letter-spacing:.24em}
+.tag{font-size:7.8px;color:#6f6f66}
+.who{margin-left:auto;font-size:6.8px;color:#6f6f66;text-transform:uppercase;letter-spacing:.08em}
+h2{font-size:7px;letter-spacing:.14em;text-transform:uppercase;color:#6f6f66;font-weight:700;
+  margin:2.8px 0 1.2px;border-bottom:1px solid #dedbd1;padding-bottom:1.5px}
+p{margin-bottom:1.3px}
+.lead{font-size:8.7px;line-height:1.40;margin:4.5px 0 1px}
+table{width:100%;border-collapse:collapse}
+th{font-size:6.4px;letter-spacing:.08em;text-transform:uppercase;color:#6f6f66;text-align:left;
+  font-weight:600;padding:1.6px 3.5px;border-bottom:1px solid #dedbd1}
+td{font-size:7.5px;padding:1.55px 3.4px;border-bottom:1px solid #f2f0ea;vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap}
+.gn{font-weight:600;white-space:nowrap}
+.off{color:#6f6f66}.neg{color:#b3261e}.pos{color:#0b6e4f}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 11px}
+ul{list-style:none}
+li{padding-left:8px;position:relative;margin-bottom:1.1px}
+li:before{content:"\2014";position:absolute;left:0;color:#6f6f66}
+.ai .row{display:grid;grid-template-columns:52px 1fr;gap:6px;padding:1.0px 0;border-bottom:1px solid #f2f0ea}
+.ai .k{font-size:6.2px;letter-spacing:.1em;text-transform:uppercase;color:#6f6f66;padding-top:1px}
+.ai .why{color:#6f6f66}
+.foot{margin-top:3.5px;border-top:1px solid #dedbd1;padding-top:2px;font-size:6.4px;color:#6f6f66;
+  display:flex;justify-content:space-between;gap:10px}
+</style></head>
+<body>
+<div class="head">
+  <div class="brand">VETO</div>
+  <div class="tag">Most trades should not happen. This tells you which ones.</div>
+  <div class="who">Dumroo 2026 &middot; Problem 1 &middot; Nitish Prabagaran</div>
+</div>
+
+<p class="lead"><b>A trading decision system whose default answer is no.</b> Five gates were built as pure functions, unit-tested, and measured against their own removal: four cost more than they earned, one survives marginally, and the only thing stable in every frame is the risk layer. In-sample 2023&ndash;25 it returns <b>+48.8%</b> against <b>+43.6%</b> for the NIFTY 50 with a <b>-19.5%</b> maximum drawdown; out-of-sample 2026 it returns <b>-13.8%</b> while the index fell 3.2%. And the test that matters most partly killed our own thesis: with every veto removed, and candidates still ranked by cost-to-edge, the same rules return <b>+79.3%</b> with a <b>-21.7%</b> drawdown, so the vetoes cost 30.5 points of return and buy 2.2 points of drawdown. That result is in this document and on the screen, not in an appendix.</p>
+
+<h2>1 &middot; The five factors: why we expected each to work, how it was measured, and what it was worth</h2>
+<table>
+<tr><th>Gate</th><th>Prior: why we expected it to work</th><th>Measurement</th><th>Data</th><th class="n">If removed:<br>return / drawdown</th></tr>
+<tr><td class="gn">Regime</td><td>Expected to help over 20-day holds, <b>positive</b>: a long entry below a falling 200-day should fail more often than it works.</td><td>Close vs the 200-day and the 200-day's own 20-session slope; either one negative vetoes <span class="off">(over a 50-day filter: it turns on noise, and this is the tide rather than the wave)</span>.</td><td>Yahoo daily bars</td><td class="n pos">+1.7 / +1.0</td></tr>
+<tr><td class="gn">Volatility state</td><td>Expected to help, <b>negative</b>: violent sessions are where stops get hit, so higher volatility should mean worse entries.</td><td>20-day realised volatility as a percentile of its own trailing year; above p80 vetoes, p60&ndash;p80 halves size <span class="off">(over an ATR percentile or India VIX: scale-free, per-name, and the index is one number where this is fifty)</span>.</td><td>Yahoo daily bars</td><td class="n neg">-20.1 / +1.5</td></tr>
+<tr><td class="gn">Cost-to-edge</td><td>Expected to help, <b>positive</b>: a move that cannot clear its own friction cannot pay, at any horizon.</td><td>1.5 &times; ATR20 divided by the modelled 0.43% round trip; below 3&times; vetoes <span class="off">(over a minimum price or turnover filter: this compares the move to what the trade actually costs)</span>.</td><td>Cost model + daily bars</td><td class="n off">0.0 / 0.0</td></tr>
+<tr><td class="gn">Breadth</td><td>Expected to help over 20-day holds, <b>positive</b>: a breakout while most names are falling is usually a false one.</td><td>Share of the 50 names above their own 50-day average; below 40% vetoes every long <span class="off">(over an advance-decline line: over 50 names it is the same information, less readable)</span>.</td><td>Yahoo daily bars</td><td class="n neg">-7.8 / +0.6</td></tr>
+<tr><td class="gn">Attention<br><span class="off">own factor</span></td><td>Expected to hurt over the following weeks, <b>negative</b>: attention spikes precede reversal, not continuation.</td><td>Daily Wikipedia pageviews z-scored against their own trailing 90-day median and MAD; above +3&sigma; vetoes <span class="off">(over Google Trends, which samples and rescales each query to 0-100 and cannot be backfilled)</span>.</td><td>Wikimedia pageviews API, keyless</td><td class="n neg">-3.1 / +0.6</td></tr>
+</table>
+<p style="font-size:6.8px;color:#6f6f66;margin-top:1.5px">Removal is leave-one-out inside the full five-gate stack, given as return / drawdown. A positive drawdown figure means the gate makes the drawdown <i>smaller</i>, because drawdowns are negative and the without-gate figure is subtracted from the with-gate one: every gate that does anything buys 0.6 to 1.5 points of drawdown while costing return. The sign is not stable across frames for three of the five; section 5 says why.</p>
+<p><b>The same five factors, tested two ways.</b> As vetoes they cost return and buy 0.6 to 1.5 points of drawdown each. As a ranking score, replacing the vetoes and ordering the candidates by the weighted z-score, they add return only by keeping the book fuller: average exposure rises from 48.2% to 61.1%, and return per point of average exposure is 1.01 either way. And one of them, cost-to-edge, used alone as the sort key, beats all five used as a score by 17.9 points in-sample. The conclusion is narrow and it is ours: these factors carry information about cost and about drawdown, and they do not carry information about which breakout will pay.</p>
+<p><b>Attention is the one factor where the literature predicts the opposite of our rule.</b> Da, Engelberg and Gao find that a rise in search volume predicts <i>higher</i> prices over the next two weeks and a reversal within the year (Journal of Finance, 66(5), 2011, 1461-1499). Our gate acts on the second half and vetoes the spike, so it is a bet against the first half of their result. Measured here: -3.1 inside the stack, +2.9 when added back to the shipped configuration. Their prediction and our number disagree, and the number is what we ship on.</p>
+
+<h2>2 &middot; The spine: three configurations, both windows</h2>
+<table>
+<tr><th>Configuration</th><th class="n">In-sample return</th><th class="n">Max drawdown</th><th class="n">Trades</th><th class="n">Profit factor</th><th class="n">2026 return</th><th class="n">2026 drawdown</th></tr>
+<tr><td>All five gates live</td><td class="n">+27.4%</td><td class="n">-18.1%</td><td class="n">86</td><td class="n">1.54</td><td class="n">-11.2%</td><td class="n">-13.9%</td></tr>
+<tr><td><b>Shipped: regime + risk layer</b></td><td class="n"><b>+48.8%</b></td><td class="n"><b>-19.5%</b></td><td class="n"><b>81</b></td><td class="n"><b>1.84</b></td><td class="n"><b>-13.8%</b></td><td class="n"><b>-16.9%</b></td></tr>
+<tr><td>No vetoes, ranked by cost-to-edge</td><td class="n">+79.3%</td><td class="n">-21.7%</td><td class="n">105</td><td class="n">1.87</td><td class="n">-10.5%</td><td class="n">-14.7%</td></tr>
+</table>
+<p style="font-size:6.8px;color:#6f6f66;margin-top:1.5px">Every configuration is disclosed, including the ones that beat the shipped one: in 2026 both alternatives lost less. 2026 has been run more than once because the configuration changed; the full list is in the README.</p>
+
+<div class="two"><div>
+<h2>3 &middot; Profit by period</h2>
+<table>
+<tr><th>Year</th><th class="n">Q1</th><th class="n">Q2</th><th class="n">Q3</th><th class="n">Q4</th><th class="n">Year</th></tr>
+<tr><td>2023</td><td class="n">0.0%</td><td class="n">+10.8%</td><td class="n">-0.1%</td><td class="n">+27.3%</td><td class="n pos">+39.6%</td></tr>
+<tr><td>2024</td><td class="n">+17.6%</td><td class="n">-5.1%</td><td class="n">+6.8%</td><td class="n">-10.3%</td><td class="n pos">+6.7%</td></tr>
+<tr><td>2025</td><td class="n">0.0%</td><td class="n">-0.3%</td><td class="n">-1.4%</td><td class="n">+2.7%</td><td class="n neg">-0.1%</td></tr>
+<tr><td>2026</td><td class="n">-10.5%</td><td class="n">-1.3%</td><td class="n">-3.3%</td><td class="n">-0.1%</td><td class="n neg">-13.8%</td></tr>
+</table>
+<p style="font-size:6.9px;margin-top:2px">The in-sample return is one year: 2023 carried it (+39.6%), 2024 added 6.7%, 2025 was flat (-0.1%). <b>2025 sits inside the sweep window and contributed -0.07%.</b> The only result-driven choices were the exit width, whose ranking reproduces without 2025 (4xATR +48.75% against 3xATR +36.04% on 2023-24 alone), and the guard re-arm, which was informed by 2026 and is disclosed in the AI log. That choice moves the 2026 result by 0.06 points, so the holdout is materially intact rather than pristine.</p>
+
+
+<h2>4 &middot; Results against the targets we set</h2>
+<table>
+<tr><th>Target</th><th class="n">In-sample</th><th class="n">2026</th></tr>
+<tr><td>Monthly +6% target hit</td><td class="n">3 of 36 months</td><td class="n">0 of 12</td></tr>
+<tr><td>Daily -2% halt fired</td><td class="n">5 times</td><td class="n">4 times</td></tr>
+<tr><td>Worst single day</td><td class="n neg">-15.7% (2024-06-04)</td><td class="n">-3.5% (2026-03-04)</td></tr>
+<tr><td>Worst month</td><td class="n">-10.2% (2024-06)</td><td class="n">-8.8% (2026-03)</td></tr>
+<tr><td>Drawdown guard fired</td><td class="n">15 times</td><td class="n">4 times</td></tr>
+</table>
+<p style="font-size:6.9px;margin-top:2px">The 6% months were 2023-11 (+16.8), 2024-01 (+7.2) and 2024-02 (+10.3). The targets were set before the test and the system did not meet them. That is disclosed here rather than left for a judge to find.</p>
+
+</div>
+<div><h2>5 &middot; Limits, and the significance question</h2>
+<ul>
+<li><b>The strongest objection, in the words a judge will use: this is a 200-day filter with a risk layer.</b> That is close to right, and our own numbers say so: regime is the only factor that pays, and the risk layer is the only part that is stable in every frame. </li>
+<li><b>Long-only cash equity.</b> 50 NIFTY names, daily bars, no shorts, no intraday, no options, no leverage. It cannot make money in a year when nothing breaks out, and 2026 was that year: 16 of 44 trades were stopped inside five sessions.</li>
+<li><b>The sample cannot establish the edge at conventional significance.</b> t is 1.43 against the 3.0 hurdle we set for a new factor, from a mean of +3.84% per trade and a standard deviation of 24.1 on 81 trades. That is why no single gate’s contribution is reported as a finding, and why the leave-one-out column disagrees in sign between frames.</li>
+<li><b>It cannot beat the index out-of-sample.</b> It won by 5.2 points in-sample and lost by 10.6 in 2026.</li>
+<li><b>4 June 2024: -15.74% of equity in one session.</b> Election results, five positions gapped through their stops at the open, and the -19.5% drawdown is measured from that peak: that single day is 80% of it, and 2,81,115 rupees. The daily halt stops new entries, it does not exit positions, so it is not a circuit breaker, and a gap is not something a stop can protect you from. The worst single trade is -3.1% of equity; the worst day in 2026 was -3.46%, on 4 March.</li>
+<li><b>It cannot see tomorrow.</b> Gates read on the close of T, entries fill at the open of T+1, pageviews read to T-1. A test deletes the future from the data and asserts every indicator is unchanged.</li>
+</ul>
+<h2>6 &middot; The capacity finding</h2>
+<p>Of 1507 signals in-sample, <b>81 were taken</b>, <b>411 were refused by a gate</b> and <b>1015 were refused because the book was full</b>: five positions, 95% deployed at the peak, one name per position. Two thirds of every refusal is capacity, not judgement. The binding constraint on this strategy is portfolio size, not the factors, which is part of why the gates' contributions are small and unstable: they are being measured on a strategy that is already capacity-limited.</p>
+</div>
+</div>
+
+<h2>7 &middot; The bonus factor, and where it came from</h2>
+<p>It took ten minutes to add, it is the one factor here nobody else will have, and it measured -3.1 inside the stack, so it ships switched off. The idea is in the build and the number decided its fate, not the other way round.</p>
+
+<h2>8 &middot; AI log: five things the agent got wrong</h2>
+<div class="ai">
+  <div class="row"><div class="k">Asked</div><div>Five gates as pure functions, each able to veto on its own, with tests.</div></div>
+  <div class="row"><div class="k">Produced</div><div>Gates that also carried a half-size rule, behind a switch that turned the veto off but left the sizing on. A disabled gate kept halving positions.</div></div>
+  <div class="row"><div class="k">Changed</div><div>Found it because two supposedly identical "no gates" runs disagreed by 57 points. A gate that is off now neither vetoes nor sizes. The shipped config moved from +45.2% to +48.8% and the attention gate's sign flipped. <span class="why">The best evidence in the build that the numbers are computed, not asserted.</span></div></div>
+  <div class="row"><div class="k">Asked</div><div>Replace the 40-day exit cap, which was cutting winners in a trend, with a trailing stop.</div></div>
+  <div class="row"><div class="k">Produced</div><div>A 3&times;ATR trail, roughly a 6% pullback for a NIFTY large cap, which is a normal week. In-sample return fell from +36.6% to +14.7%.</div></div>
+  <div class="row"><div class="k">Changed</div><div>Swept 3/4/5/6/8 and shipped 4&times;, where the trail sits where the old cap did, and disclosed it as the one parameter chosen in-sample rather than pretending it was free.</div></div>
+  <div class="row"><div class="k">Asked</div><div>A drawdown guard that stops new entries at -15%.</div></div>
+  <div class="row"><div class="k">Produced</div><div>A guard that stayed locked until a new equity high. In 2026, under that old guard, it fired on 1 September and the system never traded again that year: a permanent lockout dressed up as risk control.</div></div>
+  <div class="row"><div class="k">Changed</div><div>Re-arms on recovery to within 5% of the peak or 20 sessions, whichever comes first, and every fire and re-arm is a logged event. It costs 4.5 in-sample points against the old behaviour and changes nothing out-of-sample, and both numbers are stated.</div></div>
+  <div class="row"><div class="k">Asked</div><div>A baseline with every veto removed, to show what the vetoes are worth.</div></div>
+  <div class="row"><div class="k">Produced</div><div>+79.3% with no vetoes, candidates still ranked by cost-to-edge, against +48.8% shipped: the baseline the product was meant to beat beat the product.</div></div>
+  <div class="row"><div class="k">Changed</div><div>Kept it and made it the opening paragraph instead of dropping the comparison. The shipped configuration keeps the one gate that paid inside the full stack plus the risk layer, which is the only part that is stable in every frame.</div></div>
+  <div class="row"><div class="k">Asked</div><div>Replace the five vetoes with one weighted score, since 67% of refusals are capacity and the brief says &ldquo;weighs&rdquo;, not &ldquo;vetoes&rdquo;.</div></div>
+  <div class="row"><div class="k">Produced</div><div>A higher return in both windows: <b>+61.5%</b> in-sample and <b>-11.4%</b> in 2026, against +48.8% and -13.8% shipped.</div></div>
+  <div class="row"><div class="k">Changed</div><div>Rejected it. The gain decomposed into exposure rather than selection, return per point of average exposure identical at 1.01 in both, and a single existing factor used as the sort key beat the five-factor score by 17.9 points. <span class="why">It looked like a win until it was taken apart.</span></div></div>
+</div>
+
+<div class="foot">
+  <span>One command: <span class="mono">python run_backtest.py</span>, then <span class="mono">python app.py</span>. 121 tests, no API keys, reproducible from cached data.</span>
+  <span>Costs per trade: brokerage, STT, exchange, SEBI, GST, stamp, spread, 0.05% slippage each way = 0.43% round trip.</span>
+</div>
+</body></html>

@@ -1,0 +1,13 @@
+variant,gate,return_pct,max_dd_pct,profit_factor,trades,delta_vs_full_stack,delta_vs_shipped
+all five gates live,,27.4,-18.07,1.54,86,0.0,-21.43
+"all five, without regime",regime,25.66,-19.04,1.5,100,-1.74,
+"all five, without volatility",volatility,47.46,-19.61,1.6,91,20.06,
+"all five, without cost-to-edge",cost-to-edge,27.4,-18.07,1.54,86,0.0,
+"all five, without breadth",breadth,35.15,-18.71,1.68,92,7.75,
+"all five, without attention",attention,30.52,-18.67,1.61,86,3.12,
+shipped config: regime,,48.83,-19.48,1.84,81,21.43,0.0
+"shipped, attention added back",attention,51.69,-19.4,1.93,78,,2.86
+"shipped, breadth added back",breadth,38.83,-19.27,1.5,96,,-10.0
+"shipped, cost-to-edge added back",cost-to-edge,48.83,-19.48,1.84,81,,0.0
+"shipped, volatility added back",volatility,37.94,-18.83,1.75,84,,-10.89
+no gates at all,all,79.33,-21.69,1.87,105,51.93,30.5

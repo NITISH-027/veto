@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-12-18",
+  "latest_session": "2026-12-24",
+  "sessions_since": 4,
+  "symbol": "BSE",
+  "action": "BUY",
+  "reason": "ENTER \u00b7 regime +21.7% vs 200d, slope +3.24%",
+  "gates": [
+    {
+      "name": "regime",
+      "passed": true,
+      "value": 21.73,
+      "label": "regime +21.7% vs 200d, slope +3.24%",
+      "size_mult": 1.0,
+      "reached": true
+    },
+    {
+      "name": "volatility",
+      "passed": true,
+      "value": 85.71,
+      "label": "vol p86 > p80 (gate off)",
+      "size_mult": 1.0,
+      "reached": true
+    },
+    {
+      "name": "cost-to-edge",
+      "passed": true,
+      "value": 10.53,
+      "label": "edge 10.5x cost (4.56% move vs 0.43% round trip) (gate off)",
+      "size_mult": 1.0,
+      "reached": true
+    },
+    {
+      "name": "breadth",
+      "passed": true,
+      "value": 76.0,
+      "label": "breadth 76% above 50d (gate off)",
+      "size_mult": 1.0,
+      "reached": true
+    },
+    {
+      "name": "attention",
+      "passed": true,
+      "value": 0.0,
+      "label": "attention +0.0 sigma (gate off)",
+      "size_mult": 1.0,
+      "reached": true
+    }
+  ],
+  "candidates_today": 4,
+  "passed_today": 4,
+  "vetoed_today": 0,
+  "breadth_pct": 76.0,
+  "note": "all live gates cleared, 1 of 5 live",
+  "universe": 50,
+  "disabled_gates": [
+    "attention",
+    "breadth",
+    "cost-to-edge",
+    "volatility"
+  ],
+  "log": [
+    {
+      "date": "2026-12-24",
+      "symbol": "\u2014",
+      "action": "NO SETUP",
+      "reason": "no close above the prior 20d high",
+      "candidates": 0
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "\u2014",
+      "action": "NO SETUP",
+      "reason": "no close above the prior 20d high",
+      "candidates": 0
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "\u2014",
+      "action": "NO SETUP",
+      "reason": "no close above the prior 20d high",
+      "candidates": 0
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "\u2014",
+      "action": "NO SETUP",
+      "reason": "no close above the prior 20d high",
+      "candidates": 0
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "BSE",
+      "action": "BUY",
+      "reason": "ENTER \u00b7 regime +21.7% vs 200d, slope +3.24%",
+      "candidates": 4
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "\u2014",
+      "action": "NO SETUP",
+      "reason": "no close above the prior 20d high",
+      "candidates": 0
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "SUNPHARMA",
+      "action": "BUY",
+      "reason": "ENTER \u00b7 regime +13.3% vs 200d, slope +1.38%",
+      "candidates": 2
+    }
+  ]
+}
