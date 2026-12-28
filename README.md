@@ -1,5 +1,6 @@
 # VETO
 
+**Live dashboard: https://veto-sage.vercel.app/** - opens in the browser, no install, no login.
 **Most trades should not happen. This tells you which ones.**
 
 A trading decision system whose default answer is no. Five gates are built, tested and measured; the shipped configuration turns on the one that paid and the full risk layer, and turns the other four off by default with their numbers still on the screen. The hero output is `STAY OUT` with the name of the gate that killed the trade and the number that killed it.
