@@ -19,6 +19,8 @@ import os
 import numpy as np
 import pandas as pd
 
+from .live import plural
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(HERE, "assets")
 GATES = ("regime", "volatility", "cost-to-edge", "breadth", "attention")
@@ -245,7 +247,7 @@ def render(outputs_dir: str = "outputs", live: dict = None) -> str:
     if live.get("sessions_since"):
         under.append(f"{live['sessions_since']} sessions ago")
     kicker = (f"Decision \u00b7 {esc(live['as_of'])} \u00b7 "
-              f"{live['candidates_today']} candidates \u00b7 "
+              f"{plural(live['candidates_today'], 'candidate')} \u00b7 "
               f"{live['vetoed_today']} vetoed")
 
     # ---- the five gates ----------------------------------------------------

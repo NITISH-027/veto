@@ -15,6 +15,11 @@ LOOKBACK = 20      # sessions to look back for the last real setup
 LOG_DAYS = 7       # rows in the decision log
 
 
+def plural(count: int, word: str) -> str:
+    """'1 candidate', '4 candidates': the screen reads its own count out loud."""
+    return f"{count} {word}" + ("" if count == 1 else "s")
+
+
 def live_decision(prices: dict, cfg: Config, costs: Costs, attention: dict = None,
                   as_of: str = None, disabled: frozenset = frozenset()) -> dict:
     panel, calendar = build_panel(prices, cfg)
@@ -41,7 +46,7 @@ def live_decision(prices: dict, cfg: Config, costs: Costs, attention: dict = Non
 
     n_live = 5 - len(disabled)
     note = (f"all live gates cleared, {n_live} of 5 live" if hero.action == BUY
-            else (f"closest miss of {len(candidates)} candidates" if candidates
+            else (f"closest miss of {plural(len(candidates), 'candidate')}" if candidates
                   else "no breakout candidate"))
 
     gate_rows = []
